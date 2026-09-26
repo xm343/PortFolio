@@ -107,7 +107,7 @@ export default function Skills() {
           <div className="flex flex-wrap justify-center gap-2 max-w-4xl mx-auto">
             {[
               "React.js", "Node.js", "Express.js", "MongoDB", "JavaScript ES6+",
-              "Tailwind CSS", "HTML5", "CSS3", "Git", "GitHub", "Linux (Debian/Arch)",
+              "Tailwind CSS", "HTML5", "CSS3", "Git", "GitHub", "Linux (Fedora/Debian/Arch)",
               "AWS", "SSH", "REST APIs", "VSCodium", "Vite"
             ].map((tech) => (
               <span

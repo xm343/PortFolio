@@ -59,7 +59,7 @@ export const portfolioData = {
       description: "Modern workflows, cloud infrastructure, and OS tooling",
       skills: [
         { name: "Git & GitHub", level: "Advanced" },
-        { name: "Linux (Debian & Arch)", level: "Advanced" },
+        { name: "Linux (Fedora, Debian & Arch)", level: "Advanced" },
         { name: "AWS Cloud", level: "Intermediate" },
         { name: "SSH & Remote Administration", level: "Intermediate" },
         { name: "VSCodium / VS Code", level: "Advanced" },
@@ -109,14 +109,14 @@ export const portfolioData = {
       id: "linux-cloud-stack",
       title: "Linux & Cloud Infrastructure",
       tagline: "DevOps & System Configuration",
-      description: "Custom Linux (Arch/Debian) development and deployment environment with AWS EC2 instances, secure SSH keys, automated bash deployment scripts, and Git workflows.",
+      description: "Custom Linux (Fedora, Debian, Arch) development and deployment environment with AWS EC2 instances, secure SSH keys, automated bash deployment scripts, and Git workflows.",
       keyFeatures: [
         "Configured secure remote access with SSH key management",
         "AWS EC2 instance provisioning and Node.js process management",
-        "Arch Linux and Debian environment customization for software development",
+        "Fedora, Debian, and Arch Linux environment configuration for software development",
         "Automated Git-based deployment pipelines"
       ],
-      technologies: ["Linux (Debian/Arch)", "AWS", "SSH", "Bash", "Git"],
+      technologies: ["Linux (Fedora/Debian/Arch)", "AWS", "SSH", "Bash", "Git"],
       githubUrl: "https://github.com/xm343",
       liveUrl: null,
       featured: false,

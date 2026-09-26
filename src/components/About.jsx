@@ -19,7 +19,7 @@ export default function About() {
     {
       icon: <Terminal className="w-6 h-6 text-emerald-400" />,
       title: "Linux & Terminal Native",
-      description: "Daily driver on Arch Linux and Debian, comfortable navigating shells, SSH remote sessions, and server configs.",
+      description: "Daily driver on Fedora and Linux distributions (Debian, Arch), comfortable navigating shells, SSH remote sessions, and server configs.",
     },
     {
       icon: <GitBranch className="w-6 h-6 text-purple-400" />,

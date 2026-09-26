@@ -56,7 +56,7 @@ export default function Hero() {
               <span className="hidden sm:inline text-slate-600">•</span>
               <span className="flex items-center gap-1.5">
                 <Terminal className="w-4 h-4 text-indigo-400" />
-                Arch & Debian Linux Native
+                Fedora, Arch & Debian Linux Native
               </span>
             </div>
 
