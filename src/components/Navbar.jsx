@@ -56,7 +56,7 @@ export default function Navbar() {
               href="#contact"
               className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-mono text-zinc-950 bg-zinc-100 hover:bg-white rounded-md transition-all font-medium ml-2 active:scale-95"
             >
-              <span>contact</span>
+              <span>get in touch</span>
               <ArrowUpRight className="w-3 h-3" />
             </a>
           </nav>
@@ -93,7 +93,7 @@ export default function Navbar() {
               onClick={() => setIsMobileMenuOpen(false)}
               className="flex items-center justify-center gap-1.5 w-full px-3 py-2 text-xs font-mono text-zinc-950 bg-zinc-100 hover:bg-white rounded-md transition-all font-medium"
             >
-              <span>contact</span>
+              <span>get in touch</span>
               <ArrowUpRight className="w-3 h-3" />
             </a>
           </div>
