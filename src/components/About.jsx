@@ -1,5 +1,5 @@
 import React from 'react';
-import { Layers, Server, Terminal, GitBranch, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Layers, Server, Terminal, GitBranch, ArrowRight } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function About() {
@@ -7,116 +7,86 @@ export default function About() {
 
   const coreStrengths = [
     {
-      icon: <Layers className="w-6 h-6 text-indigo-400" />,
-      title: "MERN Stack Proficiency",
-      description: "Deep expertise in tying React.js frontends to Node.js / Express backends backed by MongoDB schemas.",
+      title: "MERN Stack Architecture",
+      description: "Developing cohesive web applications connecting responsive React frontends with Express/Node.js servers and MongoDB database models.",
     },
     {
-      icon: <Server className="w-6 h-6 text-cyan-400" />,
-      title: "RESTful API Engineering",
-      description: "Building structured, secure, and performant REST endpoints with clean request validation and middleware.",
+      title: "RESTful API Design",
+      description: "Designing structured, secure, and documented REST endpoints with robust validation, routing, and controller architecture.",
     },
     {
-      icon: <Terminal className="w-6 h-6 text-emerald-400" />,
-      title: "Linux & Terminal Native",
-      description: "Daily driver on Fedora and Linux distributions (Debian, Arch), comfortable navigating shells, SSH remote sessions, and server configs.",
+      title: "Linux & Shell Environments",
+      description: "Working daily across Fedora, Debian, and Arch Linux with bash scripting, SSH server management, and system configuration.",
     },
     {
-      icon: <GitBranch className="w-6 h-6 text-purple-400" />,
-      title: "Version Control & CI/CD",
-      description: "Experienced with Git branching models, GitHub collaboration, automated builds, and cloud deployment.",
+      title: "Cloud & Version Control",
+      description: "Managing deployments on AWS EC2, automated Git workflows, CI/CD pipelines, and GitHub collaboration.",
     },
   ];
 
   return (
-    <section id="about" className="py-24 relative bg-[#090d16]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="about" className="py-16 md:py-20 border-t border-zinc-800/80">
+      <div className="max-w-4xl mx-auto px-5 sm:px-6">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
-          <div className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold uppercase tracking-wider text-cyan-400 bg-cyan-400/10 px-3 py-1 rounded-full border border-cyan-400/20">
-            About Me
+        <div className="mb-10 space-y-1">
+          <div className="text-xs font-mono text-zinc-500 uppercase tracking-wider">
+            // 01. about
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Driven by clean architecture & scalable web engineering
+          <h2 className="text-xl sm:text-2xl font-bold text-zinc-100 tracking-tight">
+            Background & Engineering
           </h2>
-          <p className="text-slate-400 text-base sm:text-lg">
-            A developer who loves crafting seamless user experiences and backing them up with resilient backend infrastructure.
-          </p>
         </div>
 
-        {/* Content Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          
-          {/* Bio text block */}
-          <div className="lg:col-span-6 space-y-6">
-            <div className="glass-panel p-6 sm:p-8 rounded-2xl border border-white/5 space-y-5">
-              <h3 className="text-xl font-bold text-white flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-indigo-500"></span>
-                My Journey & Approach
-              </h3>
-              <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
-                {personal.bio}
-              </p>
-              <p className="text-slate-400 leading-relaxed text-sm">
-                Whether creating an end-to-end full stack web application like <strong className="text-indigo-400 font-semibold">Xeroxify</strong> or refining interactive client-side state in React with applications like <strong className="text-indigo-400 font-semibold">Monsters Rolodex</strong>, I value code readability, component reusability, and lightning-fast responsiveness.
-              </p>
-              
-              <div className="pt-2 border-t border-slate-800">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-slate-300 font-mono">
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                    <span>Location: Alappuzha, Kerala</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                    <span>Languages: English, Malayalam, Hindi, Tamil</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                    <span>Tools: VSCodium, Git</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                    <span>Cloud: AWS, SSH</span>
-                  </div>
-                </div>
-              </div>
+        {/* Narrative & Details */}
+        <div className="space-y-8">
+          <div className="space-y-4 text-zinc-300 text-sm sm:text-base leading-relaxed">
+            <p>
+              {personal.bio}
+            </p>
+            <p className="text-zinc-400">
+              I place high value on clean, readable code, thoughtful component separation, and building web experiences that load quickly and feel responsive on any screen size.
+            </p>
+          </div>
 
-              <div className="pt-4">
-                <a
-                  href="#projects"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-500 rounded-lg shadow-md transition-all active:scale-95"
-                >
-                  <span>Explore Featured Projects</span>
-                  <ArrowRight className="w-4 h-4" />
-                </a>
+          {/* Quick Specifications Grid */}
+          <div className="p-5 rounded-lg bg-zinc-900/40 border border-zinc-800 text-xs font-mono text-zinc-300">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <span className="text-zinc-500">Location: </span>
+                <span>{personal.location}</span>
+              </div>
+              <div>
+                <span className="text-zinc-500">Spoken Languages: </span>
+                <span>{personal.languages}</span>
+              </div>
+              <div>
+                <span className="text-zinc-500">Operating Systems: </span>
+                <span>Fedora, Debian, Arch Linux</span>
+              </div>
+              <div>
+                <span className="text-zinc-500">Cloud & Tools: </span>
+                <span>AWS, SSH, Git, VSCodium</span>
               </div>
             </div>
           </div>
 
-          {/* Core Strengths Grid */}
-          <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {/* Core Strengths 2x2 Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
             {coreStrengths.map((item, idx) => (
               <div
                 key={idx}
-                className="glass-card p-5 sm:p-6 rounded-2xl border border-slate-800 flex flex-col justify-between"
+                className="p-5 rounded-lg bg-zinc-900/30 border border-zinc-800/80 hover:border-zinc-700 transition-colors"
               >
-                <div>
-                  <div className="w-12 h-12 rounded-xl bg-slate-800/80 border border-white/5 flex items-center justify-center mb-4 shadow-inner">
-                    {item.icon}
-                  </div>
-                  <h4 className="text-base font-bold text-white mb-2">
-                    {item.title}
-                  </h4>
-                  <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                    {item.description}
-                  </p>
-                </div>
+                <h3 className="text-sm font-semibold text-zinc-100 mb-2">
+                  {item.title}
+                </h3>
+                <p className="text-xs text-zinc-400 leading-relaxed">
+                  {item.description}
+                </p>
               </div>
             ))}
           </div>
-
         </div>
 
       </div>

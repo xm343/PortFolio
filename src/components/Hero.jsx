@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Mail, MapPin, Sparkles, Terminal } from 'lucide-react';
+import { ArrowDown, Mail, MapPin, Terminal, ArrowUpRight } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 import { portfolioData } from '../data/portfolioData';
 import avatarImg from '../assets/me.jpeg';
@@ -8,165 +8,115 @@ export default function Hero() {
   const { personal, metrics } = portfolioData;
 
   return (
-    <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-grid-pattern">
-      {/* Ambient background glow accents */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[350px] bg-gradient-to-tr from-indigo-600/20 via-purple-600/15 to-cyan-500/20 blur-[120px] pointer-events-none rounded-full" />
-      <div className="absolute top-10 right-10 w-72 h-72 bg-cyan-500/10 blur-[100px] pointer-events-none rounded-full" />
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-          
-          {/* Left Column: Text & CTAs */}
-          <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-            
-            {/* Status Pill */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 backdrop-blur-md">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-              <span className="w-2 h-2 -ml-3.5 rounded-full bg-emerald-400" />
-              <span>{personal.status}</span>
+    <section className="relative pt-28 pb-16 md:pt-36 md:pb-20">
+      <div className="max-w-4xl mx-auto px-5 sm:px-6">
+        
+        {/* Top: Avatar & Status */}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 mb-8">
+          <div className="flex items-center gap-4">
+            <div className="relative">
+              <img
+                src={avatarImg}
+                alt={personal.name}
+                className="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-center border border-zinc-800 bg-zinc-900"
+                onError={(e) => {
+                  e.target.src = './me.jpeg';
+                }}
+              />
+              <span className="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-emerald-500 border-2 border-[#09090b]" />
             </div>
-
-            {/* Main Heading */}
-            <div className="space-y-2">
-              <h2 className="text-sm sm:text-base font-mono tracking-wider text-cyan-400 uppercase font-semibold">
-                Welcome to my portfolio
-              </h2>
-              <h1 className="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight">
-                Hi, I'm <span className="text-gradient">{personal.name}</span>
+            <div>
+              <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-zinc-100">
+                {personal.name}
               </h1>
-              <p className="text-xl sm:text-2xl font-medium text-slate-300">
-                {personal.title} <span className="text-indigo-400 font-mono text-lg">/ MERN Stack Engineer</span>
+              <p className="text-sm font-mono text-zinc-400">
+                {personal.title} <span className="text-zinc-500">/ MERN Stack</span>
               </p>
             </div>
-
-            {/* Bio description */}
-            <p className="text-base sm:text-lg text-slate-400 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              Passionate about architecting responsive, high-performance web applications with{' '}
-              <span className="text-slate-200 font-semibold">React.js</span>,{' '}
-              <span className="text-slate-200 font-semibold">Node.js</span>, and{' '}
-              <span className="text-slate-200 font-semibold">MongoDB</span>. Thriving in Linux environments and dedicated to clean code and scalable cloud deployments.
-            </p>
-
-            {/* Location & Quick Info */}
-            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs sm:text-sm text-slate-400">
-              <span className="flex items-center gap-1.5">
-                <MapPin className="w-4 h-4 text-cyan-400" />
-                {personal.location}
-              </span>
-              <span className="hidden sm:inline text-slate-600">•</span>
-              <span className="flex items-center gap-1.5">
-                <Terminal className="w-4 h-4 text-indigo-400" />
-                Fedora, Arch & Debian Linux Native
-              </span>
-            </div>
-
-            {/* Call To Actions */}
-            <div className="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-4">
-              <a
-                href="#projects"
-                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 rounded-xl shadow-lg shadow-indigo-600/30 hover:shadow-indigo-600/50 transition-all duration-200 active:scale-95"
-              >
-                <span>View My Work</span>
-                <ArrowRight className="w-4 h-4" />
-              </a>
-
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-slate-200 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 hover:border-slate-600 rounded-xl transition-all duration-200 active:scale-95"
-              >
-                <Mail className="w-4 h-4 text-cyan-400" />
-                <span>Get In Touch</span>
-              </a>
-            </div>
-
-            {/* Social Links */}
-            <div className="pt-4 flex items-center justify-center lg:justify-start gap-4">
-              <span className="text-xs uppercase font-mono tracking-wider text-slate-500">
-                Connect:
-              </span>
-              <a
-                href={personal.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub profile"
-                className="p-2.5 rounded-lg bg-slate-800/60 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700/50 hover:border-indigo-500/50 transition-all"
-              >
-                <GithubIcon className="w-5 h-5" />
-              </a>
-              <a
-                href={personal.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn profile"
-                className="p-2.5 rounded-lg bg-slate-800/60 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700/50 hover:border-indigo-500/50 transition-all"
-              >
-                <LinkedinIcon className="w-5 h-5 text-[#0077b5]" />
-              </a>
-              <a
-                href={`mailto:${personal.email}`}
-                aria-label="Send Email"
-                className="p-2.5 rounded-lg bg-slate-800/60 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700/50 hover:border-indigo-500/50 transition-all"
-              >
-                <Mail className="w-5 h-5 text-indigo-400" />
-              </a>
-            </div>
-
           </div>
 
-          {/* Right Column: Profile Photo Card with Modern Frame */}
-          <div className="lg:col-span-5 flex justify-center">
-            <div className="relative group">
-              {/* Outer decorative glow */}
-              <div className="absolute -inset-1 bg-gradient-to-r from-indigo-500 via-purple-500 to-cyan-500 rounded-3xl blur-xl opacity-40 group-hover:opacity-75 transition duration-500 group-hover:scale-105" />
-              
-              {/* Frame Card */}
-              <div className="relative rounded-2xl p-3 bg-[#0d1322] border border-white/10 shadow-2xl">
-                <div className="relative overflow-hidden rounded-xl w-64 h-64 sm:w-80 sm:h-80 bg-slate-800">
-                  <img
-                    src={avatarImg}
-                    alt={personal.name}
-                    className="w-full h-full object-cover object-center transform transition duration-500 group-hover:scale-105"
-                    onError={(e) => {
-                      // Fallback if needed
-                      e.target.src = './me.jpeg';
-                    }}
-                  />
-                  {/* Subtle gradient overlay at bottom of photo */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#090d16]/80 via-transparent to-transparent opacity-60" />
-                </div>
-
-                {/* Floating pill badge on the photo card */}
-                <div className="absolute -bottom-4 -left-4 sm:-bottom-5 sm:-left-5 glass-panel py-2 px-4 rounded-xl border border-indigo-500/30 shadow-xl flex items-center gap-3">
-                  <div className="w-8 h-8 rounded-lg bg-indigo-500/20 flex items-center justify-center text-indigo-400">
-                    <Sparkles className="w-4 h-4 text-cyan-400" />
-                  </div>
-                  <div>
-                    <div className="text-xs text-slate-400 font-mono">Specialization</div>
-                    <div className="text-xs font-bold text-white">MERN & Modern Web</div>
-                  </div>
-                </div>
-
-                <div className="absolute -top-3 -right-3 sm:-top-4 sm:-right-4 glass-panel py-1.5 px-3 rounded-xl border border-white/10 shadow-lg flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  <span className="text-[11px] font-mono font-medium text-slate-300">Open to Hire</span>
-                </div>
-              </div>
-            </div>
+          <div className="inline-flex items-center gap-2 self-start sm:self-center px-3 py-1 rounded-full text-xs font-mono text-zinc-400 bg-zinc-900/60 border border-zinc-800">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+            <span>Open to opportunities</span>
           </div>
-
         </div>
 
-        {/* Metrics Bar */}
-        <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4">
-          {metrics.map((metric, idx) => (
-            <div
-              key={idx}
-              className="glass-card p-4 rounded-xl border border-slate-800/80 text-center"
+        {/* Bio Narrative */}
+        <div className="space-y-4 mb-8">
+          <p className="text-base sm:text-lg text-zinc-300 leading-relaxed max-w-3xl">
+            Full Stack Developer specializing in the <span className="text-white font-medium">MERN stack</span> (React.js, Node.js, Express.js, MongoDB). Focused on clean architecture, scalable APIs, and building intuitive user experiences in Linux environments.
+          </p>
+
+          <div className="flex flex-wrap items-center gap-y-2 gap-x-4 text-xs font-mono text-zinc-400">
+            <span className="flex items-center gap-1.5">
+              <MapPin className="w-3.5 h-3.5 text-zinc-500" />
+              {personal.location}
+            </span>
+            <span className="text-zinc-600">•</span>
+            <span className="flex items-center gap-1.5">
+              <Terminal className="w-3.5 h-3.5 text-zinc-500" />
+              Fedora, Debian & Arch Linux
+            </span>
+          </div>
+        </div>
+
+        {/* Action Buttons & Socials */}
+        <div className="flex flex-wrap items-center justify-between gap-4 pt-4 pb-8 border-b border-zinc-800/80">
+          <div className="flex items-center gap-3">
+            <a
+              href="#projects"
+              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-mono font-medium text-zinc-950 bg-zinc-100 hover:bg-white rounded-md transition-all active:scale-95"
             >
-              <div className="text-xs font-mono uppercase tracking-wider text-slate-400 mb-1">
+              <span>view projects</span>
+              <ArrowDown className="w-3 h-3" />
+            </a>
+
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-mono font-medium text-zinc-300 hover:text-white bg-zinc-900/80 hover:bg-zinc-800 border border-zinc-800 rounded-md transition-all active:scale-95"
+            >
+              <Mail className="w-3 h-3 text-zinc-400" />
+              <span>get in touch</span>
+            </a>
+          </div>
+
+          <div className="flex items-center gap-3">
+            <a
+              href={personal.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              className="p-2 rounded-md text-zinc-400 hover:text-white hover:bg-zinc-900 border border-zinc-800/60 transition-colors"
+            >
+              <GithubIcon className="w-4 h-4" />
+            </a>
+            <a
+              href={personal.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="p-2 rounded-md text-zinc-400 hover:text-white hover:bg-zinc-900 border border-zinc-800/60 transition-colors"
+            >
+              <LinkedinIcon className="w-4 h-4" />
+            </a>
+            <a
+              href={`mailto:${personal.email}`}
+              aria-label="Email"
+              className="p-2 rounded-md text-zinc-400 hover:text-white hover:bg-zinc-900 border border-zinc-800/60 transition-colors"
+            >
+              <Mail className="w-4 h-4" />
+            </a>
+          </div>
+        </div>
+
+        {/* Minimal Metrics Strip */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6">
+          {metrics.map((metric, idx) => (
+            <div key={idx} className="space-y-0.5">
+              <div className="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">
                 {metric.label}
               </div>
-              <div className="text-lg sm:text-xl font-bold text-white">
+              <div className="text-sm font-semibold text-zinc-200">
                 {metric.value}
               </div>
             </div>

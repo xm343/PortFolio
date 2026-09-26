@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Mail, Terminal } from 'lucide-react';
+import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function Navbar() {
@@ -16,69 +16,59 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'About', href: '#about' },
-    { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
+    { name: 'Skills', href: '#skills' },
     { name: 'Education', href: '#education' },
     { name: 'Contact', href: '#contact' },
   ];
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-200 ${
         isScrolled
-          ? 'glass-panel shadow-lg shadow-black/20 py-3'
+          ? 'bg-[#09090b]/85 backdrop-blur-md border-b border-zinc-800/80 py-3.5'
           : 'bg-transparent py-5'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-4xl mx-auto px-5 sm:px-6">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a
             href="#"
-            className="flex items-center gap-2 group text-white font-mono text-lg font-bold tracking-tight"
+            className="flex items-center gap-2 group text-zinc-100 font-mono text-sm tracking-tight hover:text-white transition-colors"
           >
-            <div className="w-9 h-9 rounded-lg bg-gradient-to-tr from-indigo-600 to-cyan-400 p-[1px] flex items-center justify-center shadow-lg shadow-indigo-500/20 group-hover:shadow-indigo-500/40 transition-all">
-              <div className="w-full h-full bg-[#0b0f19] rounded-[7px] flex items-center justify-center">
-                <Terminal className="w-4 h-4 text-cyan-400" />
-              </div>
-            </div>
-            <span>
-              abhijith<span className="text-cyan-400">.dev</span>
-            </span>
+            <span className="w-2 h-2 rounded-full bg-zinc-400 group-hover:bg-white transition-colors" />
+            <span className="font-semibold">abhijith sivadas</span>
           </a>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-6">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-sm font-medium text-slate-300 hover:text-cyan-400 transition-colors"
+                className="text-xs font-mono text-zinc-400 hover:text-zinc-100 transition-colors"
               >
                 {link.name}
               </a>
             ))}
-          </nav>
-
-          {/* Action Button */}
-          <div className="hidden md:flex items-center gap-4">
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-white bg-indigo-600/90 hover:bg-indigo-600 rounded-lg shadow-sm hover:shadow-indigo-500/30 hover:shadow-md transition-all duration-200 border border-indigo-400/30 active:scale-95"
+              className="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-mono text-zinc-950 bg-zinc-100 hover:bg-white rounded-md transition-all font-medium ml-2 active:scale-95"
             >
-              <Mail className="w-4 h-4" />
-              <span>Get In Touch</span>
+              <span>contact</span>
+              <ArrowUpRight className="w-3 h-3" />
             </a>
-          </div>
+          </nav>
 
           {/* Mobile Menu Button */}
           <div className="md:hidden">
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="p-2 text-slate-300 hover:text-white rounded-lg hover:bg-slate-800/60 transition-colors"
+              className="p-1.5 text-zinc-400 hover:text-white rounded-md hover:bg-zinc-800/60 transition-colors"
               aria-label="Toggle menu"
             >
-              {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
         </div>
@@ -86,13 +76,13 @@ export default function Navbar() {
 
       {/* Mobile Menu Dropdown */}
       {isMobileMenuOpen && (
-        <div className="md:hidden glass-panel border-b border-white/10 px-4 pt-2 pb-6 space-y-3 animate-fade-in">
+        <div className="md:hidden bg-[#09090b]/95 backdrop-blur-md border-b border-zinc-800 px-5 pt-3 pb-6 space-y-2">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
               onClick={() => setIsMobileMenuOpen(false)}
-              className="block px-3 py-2 text-base font-medium text-slate-200 hover:text-cyan-400 hover:bg-slate-800/40 rounded-md transition-colors"
+              className="block px-3 py-2 text-xs font-mono text-zinc-300 hover:text-white hover:bg-zinc-900 rounded-md transition-colors"
             >
               {link.name}
             </a>
@@ -101,10 +91,10 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={() => setIsMobileMenuOpen(false)}
-              className="flex items-center justify-center gap-2 w-full px-4 py-2.5 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-500 rounded-lg shadow-md transition-all"
+              className="flex items-center justify-center gap-1.5 w-full px-3 py-2 text-xs font-mono text-zinc-950 bg-zinc-100 hover:bg-white rounded-md transition-all font-medium"
             >
-              <Mail className="w-4 h-4" />
-              <span>Get In Touch</span>
+              <span>contact</span>
+              <ArrowUpRight className="w-3 h-3" />
             </a>
           </div>
         </div>
