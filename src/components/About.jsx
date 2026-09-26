@@ -70,7 +70,7 @@ export default function About() {
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                    <span>Language: English, Malayalam</span>
+                    <span>Languages: English, Malayalam, Hindi, Tamil</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400" />
