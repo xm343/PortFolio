@@ -38,7 +38,7 @@ export default function Navbar() {
             className="flex items-center gap-2 group text-zinc-100 font-mono text-sm tracking-tight hover:text-white transition-colors"
           >
             <span className="w-2 h-2 rounded-full bg-zinc-400 group-hover:bg-white transition-colors" />
-            <span className="font-semibold">abhijith sivadas</span>
+            <span className="font-semibold">Abhijith Sivadas</span>
           </a>
 
           {/* Desktop Navigation */}
