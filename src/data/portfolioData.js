@@ -4,7 +4,7 @@ export const portfolioData = {
     title: "Full Stack Developer",
     subtitle: "MERN Stack Specialist & Modern Web Engineer",
     bio: "Highly motivated Full Stack Developer specializing in the MERN stack and JavaScript architecture, with a strong focus on building responsive and scalable web applications. Proficient in React.js, Node.js, Express.js, and MongoDB. Experienced in the full application lifecycle, utilizing modern version control, cloud deployment, and Linux environments to deliver robust software solutions.",
-    location: "Thiruvananthapuram, Kerala, India",
+    location: "Alappuzha, Kerala, India",
     email: "abhijithsivadas01@gmail.com",
     phone: "+91-8606802129",
     avatar: "./me.jpeg",
