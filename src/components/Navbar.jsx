@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Download, Terminal } from 'lucide-react';
+import { Menu, X, Mail, Terminal } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function Navbar() {
@@ -63,14 +63,11 @@ export default function Navbar() {
           {/* Action Button */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href={portfolioData.personal.resume}
-              download={portfolioData.personal.resumeFileName}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#contact"
               className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-white bg-indigo-600/90 hover:bg-indigo-600 rounded-lg shadow-sm hover:shadow-indigo-500/30 hover:shadow-md transition-all duration-200 border border-indigo-400/30 active:scale-95"
             >
-              <Download className="w-4 h-4" />
-              <span>Resume</span>
+              <Mail className="w-4 h-4" />
+              <span>Get In Touch</span>
             </a>
           </div>
 
@@ -102,14 +99,12 @@ export default function Navbar() {
           ))}
           <div className="pt-2">
             <a
-              href={portfolioData.personal.resume}
-              download={portfolioData.personal.resumeFileName}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#contact"
+              onClick={() => setIsMobileMenuOpen(false)}
               className="flex items-center justify-center gap-2 w-full px-4 py-2.5 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-500 rounded-lg shadow-md transition-all"
             >
-              <Download className="w-4 h-4" />
-              <span>Download Resume</span>
+              <Mail className="w-4 h-4" />
+              <span>Get In Touch</span>
             </a>
           </div>
         </div>

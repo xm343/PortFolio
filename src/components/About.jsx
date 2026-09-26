@@ -1,5 +1,5 @@
 import React from 'react';
-import { Layers, Server, Terminal, GitBranch, CheckCircle2, Download } from 'lucide-react';
+import { Layers, Server, Terminal, GitBranch, CheckCircle2, ArrowRight } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function About() {
@@ -85,14 +85,11 @@ export default function About() {
 
               <div className="pt-4">
                 <a
-                  href={personal.resume}
-                  download={personal.resumeFileName}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#projects"
                   className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-500 rounded-lg shadow-md transition-all active:scale-95"
                 >
-                  <Download className="w-4 h-4" />
-                  <span>Download Full Resume (PDF)</span>
+                  <span>Explore Featured Projects</span>
+                  <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
             </div>

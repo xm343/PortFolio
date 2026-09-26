@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Download, Mail, MapPin, Sparkles, Terminal } from 'lucide-react';
+import { ArrowRight, Mail, MapPin, Sparkles, Terminal } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 import { portfolioData } from '../data/portfolioData';
 import avatarImg from '../assets/me.jpeg';
@@ -71,22 +71,11 @@ export default function Hero() {
               </a>
 
               <a
-                href={personal.resume}
-                download={personal.resumeFileName}
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#contact"
                 className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-slate-200 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 hover:border-slate-600 rounded-xl transition-all duration-200 active:scale-95"
               >
-                <Download className="w-4 h-4 text-cyan-400" />
-                <span>Download Resume</span>
-              </a>
-
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-slate-300 hover:text-white hover:bg-slate-800/50 border border-transparent hover:border-slate-800 rounded-xl transition-all duration-200"
-              >
-                <Mail className="w-4 h-4 text-slate-400" />
-                <span>Contact Me</span>
+                <Mail className="w-4 h-4 text-cyan-400" />
+                <span>Get In Touch</span>
               </a>
             </div>
 

@@ -14,9 +14,8 @@ A responsive, high-performance portfolio website built with **React**, **Vite**,
 - **Deployment**: GitHub Pages (via GitHub Actions & `gh-pages`)
 - **Assets Included**:
   - High-resolution profile photo (`me.jpeg`)
-  - Direct download & view for resume (`Abhijith Resume.pdf` / `resume.pdf`)
 - **Sections**:
-  - **Hero**: Tagline, availability badge, profile photo, social links, resume download CTA
+  - **Hero**: Tagline, availability badge, profile photo, social links, contact CTA
   - **About**: Journey, core architectural values, Linux native background
   - **Skills**: Tabbed technical stack (Frontend, Backend, Databases, Tools & DevOps)
   - **Projects**: Filterable showcase featuring **Xeroxify** (MERN Stack) and **Monsters Rolodex** (React) with live links and repository links

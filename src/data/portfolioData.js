@@ -8,8 +8,6 @@ export const portfolioData = {
     email: "abhijithsivadas01@gmail.com",
     phone: "+91-8606802129",
     avatar: "./me.jpeg",
-    resume: "./resume.pdf",
-    resumeFileName: "Abhijith Resume.pdf",
     github: "https://github.com/xm343",
     linkedin: "https://www.linkedin.com/in/abhijith-sivadas-a8a922385",
     status: "Available for Full-time Roles & Projects",
